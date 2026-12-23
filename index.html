@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>すのーと（snowte） プライバシーポリシー / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --card: #eaf0f7;
+      --text: #131c2b;
+      --muted: #475569;
+      --primary: #1565c0;
+      --border: #cbd5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1220;
+        --surface: #141e33;
+        --card: #1a2640;
+        --text: #eef2f8;
+        --muted: #94a3b8;
+        --primary: #64b5f6;
+        --border: #2a3958;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 10px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    .lang-nav a:hover {
+      opacity: 0.85;
+    }
+    section.lang-block {
+      margin-top: 28px;
+    }
+    h2.lang-title {
+      font-size: 1.25rem;
+      margin: 0 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--primary);
+    }
+    p.lead {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+    .card ul {
+      margin: 8px 0 8px 20px;
+      padding: 0;
+      font-size: 0.92rem;
+    }
+    a {
+      color: var(--primary);
+      word-break: break-all;
+    }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>すのーと（snowte） プライバシーポリシー / Privacy Policy</h1>
+      <div class="lang-nav">
+        <a href="#ja">日本語 (Japanese)</a>
+        <a href="#en">English</a>
+      </div>
+    </header>
+
+    <section id="ja" class="lang-block" lang="ja">
+      <h2 class="lang-title">すのーと（snowte） プライバシーポリシー</h2>
+      <p class="lead">本アプリ「すのーと（snowte）」は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。本アプリにおける情報の取り扱いについて以下の通り定めます。</p>
+
+      <div class="card">
+        <h3>1. 端末内に保存されるデータ</h3>
+        <p>出発地ピン座標・出発地ラベル・よく使う入口IC・集合場所・宿泊設定・保存済みルート・車両/人数設定・スキー場料金編集・シーズン家計簿の記録は、すべてお使いの端末内（ローカルストレージ）にのみ保存されます。開発者のサーバーへ自動送信・収集することはありません。</p>
+      </div>
+
+      <div class="card">
+        <h3>2. 位置情報権限の利用目的</h3>
+        <p>出発地設定画面で「現在地から設定」をタップした場合のみ、端末の現在地を取得して地図ピン位置の移動に使用します。バックグラウンドでの位置情報取得や追跡は一切行いません。また、日本国内の座標のみ設定可能です。</p>
+      </div>
+
+      <div class="card">
+        <h3>3. 外部サービスとの通信について</h3>
+        <p>本アプリでは地図表示・道路距離算出・地名/最寄り駅名表示のために以下の外部サービスへ通信を行います。</p>
+        <ul>
+          <li>OpenStreetMap（地図タイル表示・地名逆ジオコーディング Nominatim・集合場所周辺の最寄り駅検索 Overpass API）</li>
+          <li>Valhalla 公開ルート検索サーバー（一般道区間の距離・所要時間・経路線の算出）</li>
+          <li>OSRM 公開ルート検索サーバー（高速道路区間等の距離・所要時間・経路線の算出）</li>
+          <li>Googleマップ／Yahoo!乗換案内／外部ブラウザ（ユーザーが各リンク・経路ボタンを押した際の起動）</li>
+        </ul>
+        <p>これらの通信では経路計算や地図表示に必要な座標情報のみが送信されます。</p>
+      </div>
+
+      <div class="card">
+        <h3>4. 画像シェア機能とプライバシー配慮</h3>
+        <p>「画像シェア」「一覧シェア」で生成される画像には、出発地の正確な住所ではなく共有用の出発エリア名（市町村名等）を表示する仕様としています。生成した一時画像は端末内キャッシュに保存され、ユーザーが選択したアプリへの共有にのみ使用されます。</p>
+      </div>
+
+      <div class="card">
+        <h3>5. 料金・距離・所要時間の免責事項</h3>
+        <p>本アプリが表示する高速料金・燃料費/電気代・距離・所要時間・リフト料金等は概算であり、実際の料金や交通状況・最新の制度改定（ETC割引除外日や値上げ等）と異なる場合があります。実際の出発時は各公式情報をご確認ください。</p>
+      </div>
+
+      <div class="card">
+        <h3>6. バックアップ・復元・データの削除</h3>
+        <p>「バックアップを保存（JSON）」で書き出されるファイルは、ユーザーが選択した保存先にのみ出力され、開発者のサーバーへは送信されません。本アプリ内のデータはすべて端末内に保存されており、「データ初期化」・アプリのアンインストール・端末設定からのデータ消去で完全に削除されます。</p>
+      </div>
+
+      <div class="card">
+        <h3>7. ポリシーの変更・お問い合わせ</h3>
+        <p>本プライバシーポリシーは、機能追加（広告配信の導入等を含む）や法令改正に応じて予告なく改定されることがあります。お問い合わせ・ご要望はこちら：<a href="https://x.com/naru27" target="_blank" rel="noopener noreferrer">https://x.com/naru27</a></p>
+      </div>
+    </section>
+
+    <section id="en" class="lang-block" lang="en">
+      <h2 class="lang-title">Snowte Privacy Policy</h2>
+      <p class="lead">Snowte respects your privacy and is committed to protecting your information. This policy explains how data is handled in the app.</p>
+
+      <div class="card">
+        <h3>1. Data stored on your device</h3>
+        <p>Your departure pin coordinates, departure label, favorite entry ICs, meetup points, lodging plans, saved route bookmarks, vehicle/passenger settings, resort price overrides, and season expense logs are stored solely on your device (local storage). Nothing is automatically sent to or collected on a developer server.</p>
+      </div>
+
+      <div class="card">
+        <h3>2. Location permission</h3>
+        <p>Location is accessed only when you tap the "Use GPS" button on the Departure settings screen to move the map pin. No background location tracking is performed. Only locations within Japan are supported.</p>
+      </div>
+
+      <div class="card">
+        <h3>3. External services</h3>
+        <p>The app communicates with the following external services for map display, route distance estimation, and place/station names:</p>
+        <ul>
+          <li>OpenStreetMap (map tiles, Nominatim reverse geocoding, and Overpass API for nearby station lookup within 200m of a meetup pin)</li>
+          <li>Valhalla public routing server (local-road distance, duration, and route geometry)</li>
+          <li>OSRM public routing server (highway-leg distance, duration, and route geometry)</li>
+          <li>Google Maps / Yahoo! Transit / external browser (only when you tap a link or directions button)</li>
+        </ul>
+        <p>Only the coordinates necessary for map display or route calculation are sent.</p>
+      </div>
+
+      <div class="card">
+        <h3>4. Share image privacy</h3>
+        <p>Generated share images display your shareable departure area label (e.g., municipality name) instead of your exact pin address. Temporary image files are stored in the device cache and used only when you share them to an app of your choice.</p>
+      </div>
+
+      <div class="card">
+        <h3>5. Disclaimer on estimates</h3>
+        <p>Tolls, fuel/electricity costs, distances, travel times, and lift ticket prices shown in this app are estimates and may differ from actual charges, traffic conditions, or updated pricing/ETC discount rules. Please confirm official sources before departure.</p>
+      </div>
+
+      <div class="card">
+        <h3>6. Backup, restore &amp; deleting data</h3>
+        <p>JSON backups created via "Export backup" are saved strictly to the destination you choose and are never sent to a developer server. All app data is stored locally and can be permanently deleted via "Reset all data", uninstalling the app, or clearing app data in device settings.</p>
+      </div>
+
+      <div class="card">
+        <h3>7. Changes &amp; contact</h3>
+        <p>This privacy policy may be updated due to feature additions (including advertising) or legal changes. For questions or feedback, please contact: <a href="https://x.com/naru27" target="_blank" rel="noopener noreferrer">https://x.com/naru27</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; snowte（すのーと） / Contact: <a href="https://x.com/naru27" target="_blank" rel="noopener noreferrer">@naru27</a>
+    </footer>
+  </div>
+</body>
+</html>
